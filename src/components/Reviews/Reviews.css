@@ -1,0 +1,16 @@
+.reviews-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 1000px;
+}
+
+.reviews-list__item {
+    margin-left: 20px;
+}
